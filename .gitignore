@@ -1,0 +1,10 @@
+# server
+bin/
+obj/
+.vs/
+*.db-shm
+*.db-wal
+
+# client
+node_modules/
+dist/

@@ -1,0 +1,237 @@
+:root {
+    color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "Segoe UI", Arial, sans-serif;
+    background: #f5f6f8;
+    color: #222;
+}
+
+#root {
+    text-align: left;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+/* header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* inputs and buttons */
+input, textarea, select, button {
+    font: inherit;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    color: #222;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f0f0f0;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.primary-btn {
+    background: #1976d2;
+    color: #fff;
+    border-color: #1976d2;
+}
+
+.primary-btn:hover {
+    background: #125ea8;
+}
+
+/* search and filters */
+.toolbar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.toolbar input {
+    width: 260px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+/* tickets */
+.ticket-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ticket-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 14px 16px;
+}
+
+.ticket-card h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+}
+
+.description {
+    margin: 0 0 10px;
+    color: #555;
+}
+
+.ticket-meta {
+    display: flex;
+    gap: 16px;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.ticket-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.priority-High {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.priority-Medium {
+    color: #e67e22;
+}
+
+.priority-Low {
+    color: #555;
+}
+
+.delete-btn {
+    margin-left: auto;
+    color: #c62828;
+    border-color: #e0a0a0;
+}
+
+.delete-btn:hover {
+    background: #fdecea;
+}
+
+/* messages */
+.message {
+    color: #666;
+}
+
+.error {
+    background: #fdecea;
+    color: #c62828;
+    border: 1px solid #f5c2c0;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+/* form in modal */
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.modal {
+    background: #fff;
+    border-radius: 6px;
+    padding: 20px;
+    width: 100%;
+    max-width: 460px;
+}
+
+.ticket-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.ticket-form h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.ticket-form label {
+    font-size: 14px;
+    color: #444;
+    margin-top: 6px;
+}
+
+.ticket-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.success {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+        margin: 0;
+    padding: 10px 16px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+    border-radius: 4px;
+}
+
+.status-text {
+    min-width: 150px;
+}
+
+.status-btn {
+    background: #e3f2fd;
+    color: #1976d2;
+    border-color: #90caf9;
+}
+
+.status-btn:hover {
+    background: #d0e7fb;
+}
