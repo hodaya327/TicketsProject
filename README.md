@@ -4,7 +4,7 @@
 
 ## דרישות
 
-- .NET 8 SDK
+- .NET 10 SDK
 - Node.js
 
 ## הרצה
